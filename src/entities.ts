@@ -1,5 +1,5 @@
-import { World, Entity } from "@waldrumpus/orb";
-import { Lifetime, Movement, Position, Size, Sprite } from "./components";
+import { World, Entity, Sprite } from "@waldrumpus/orb";
+import { Lifetime, Movement, Position, Size } from "./components";
 
 export function spawn(world: World, ...components: object[]): Entity {
   const e = world.create();

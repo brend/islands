@@ -1,5 +1,5 @@
-import { Scene, World, Entity } from "@waldrumpus/orb";
-import { Sprite, Position, Movement, Lifetime, Size } from "./components";
+import { Scene, World, Entity, Sprite } from "@waldrumpus/orb";
+import { Position, Movement, Lifetime, Size } from "./components";
 import { spawnBoat, spawnCloud } from "./entities";
 
 export class IslandsScene implements Scene {

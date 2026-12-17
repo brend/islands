@@ -2,7 +2,7 @@ import { Engine } from "@waldrumpus/orb";
 import { IslandsScene } from "./IslandsScene";
 
 const scene = new IslandsScene(320, 180);
-const engine = new Engine(320, 180, scene, false, "Islands", 5);
+const engine = new Engine(320, 180, scene, "Islands", 5);
 
 // Explicitly load the canvas font; CSS font-face declarations alone do not load it.
 // The fallback keeps the game playable if a font request fails.
